@@ -28,7 +28,7 @@ Il protagonista è **Alex**, un astronauta che deve esplorare gli ambienti della
 
 La missione consiste nel raggiungere **100 punti di reputazione entro 10 giorni**, evitando che il livello di sospetto raggiunga 100.
 
-Il progetto è sviluppato in **Java 24**, con interfaccia grafica **JavaFX 24.0.1**, applicando i principi studiati durante il corso di Metodologie di Programmazione.
+Il progetto è sviluppato in **Java 24**, con interfaccia grafica **JavaFX 24.0.1**, applicando i principi studiati durante il corso di Modellazione e Gestione della Conoscenza.
 
 ---
 
